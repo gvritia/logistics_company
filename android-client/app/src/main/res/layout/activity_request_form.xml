@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/section_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/section_toolbar" />
+
+    <ScrollView
+        android:id="@+id/request_form_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout style="@style/AccountForm">
+
+            <EditText
+                android:id="@+id/edit_request_code"
+                style="@style/AccountField"
+                android:hint="@string/request_number"
+                android:inputType="textCapCharacters|textNoSuggestions"
+                android:maxLength="40"
+                android:saveEnabled="false" />
+
+            <TextView
+                style="@style/FilterLabel"
+                android:labelFor="@+id/edit_client"
+                android:text="@string/client" />
+
+            <Spinner
+                android:id="@id/edit_client"
+                style="@style/FilterSpinner"
+                android:saveEnabled="false" />
+
+            <TextView
+                style="@style/FilterLabel"
+                android:labelFor="@+id/edit_operator"
+                android:text="@string/operator" />
+
+            <Spinner
+                android:id="@id/edit_operator"
+                style="@style/FilterSpinner"
+                android:saveEnabled="false" />
+
+            <EditText
+                android:id="@+id/edit_cargo"
+                style="@style/AccountField"
+                android:hint="@string/cargo_description"
+                android:inputType="textCapSentences|textMultiLine"
+                android:maxLength="500"
+                android:singleLine="false"
+                android:saveEnabled="false" />
+
+            <EditText
+                android:id="@+id/edit_pickup"
+                style="@style/AccountField"
+                android:hint="@string/pickup_address"
+                android:inputType="textPostalAddress"
+                android:maxLength="300"
+                android:saveEnabled="false" />
+
+            <EditText
+                android:id="@+id/edit_delivery"
+                style="@style/AccountField"
+                android:hint="@string/delivery_address"
+                android:inputType="textPostalAddress"
+                android:maxLength="300"
+                android:saveEnabled="false" />
+
+            <TextView
+                style="@style/FilterLabel"
+                android:text="@string/planned_delivery" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/edit_date"
+                    style="@style/AccountButton.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:enabled="false"
+                    android:text="@string/choose_date" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/edit_time"
+                    style="@style/AccountButton.Outlined"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:enabled="false"
+                    android:text="@string/choose_time" />
+            </LinearLayout>
+
+            <EditText
+                android:id="@+id/edit_weight"
+                style="@style/AccountField"
+                android:hint="@string/request_weight_hint"
+                android:inputType="numberDecimal"
+                android:maxLength="13"
+                android:digits="0123456789.,"
+                android:saveEnabled="false" />
+
+            <EditText
+                android:id="@+id/edit_price"
+                style="@style/AccountField"
+                android:hint="@string/price"
+                android:inputType="numberDecimal"
+                android:maxLength="13"
+                android:digits="0123456789.,"
+                android:saveEnabled="false" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/edit_fragile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:minHeight="48dp"
+                android:saveEnabled="false"
+                android:text="@string/fragile" />
+
+            <EditText
+                android:id="@+id/edit_tags"
+                style="@style/AccountField"
+                android:hint="@string/request_tags_hint"
+                android:inputType="textMultiLine"
+                android:maxLength="1020"
+                android:gravity="top"
+                android:minLines="2"
+                android:singleLine="false"
+                android:saveEnabled="false" />
+
+            <include layout="@layout/form_actions" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

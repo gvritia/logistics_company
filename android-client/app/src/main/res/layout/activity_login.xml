@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/account_screen"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        style="@style/AccountForm"
+        android:gravity="center_vertical">
+
+        <TextView
+            style="@style/AccountTitle"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="@string/login_title" />
+
+        <EditText
+            android:id="@+id/login_email"
+            style="@style/AccountField"
+            android:autofillHints="username"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:maxLength="254" />
+
+        <EditText
+            android:id="@+id/login_password"
+            style="@style/AccountField"
+            android:hint="@string/password"
+            android:importantForAutofill="no"
+            android:inputType="textPassword"
+            android:maxLength="256"
+            android:saveEnabled="false" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sign_in"
+            style="@style/AccountButton"
+            android:text="@string/sign_in" />
+
+        <include layout="@layout/account_status" />
+    </LinearLayout>
+</ScrollView>

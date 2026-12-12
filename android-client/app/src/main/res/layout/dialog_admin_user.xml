@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout style="@style/AccountForm" android:paddingTop="8dp" android:paddingBottom="8dp">
+
+        <EditText
+            android:id="@+id/admin_user_name"
+            style="@style/AccountField"
+            android:hint="@string/user_display_name"
+            android:inputType="textCapWords"
+            android:maxLength="160" />
+
+        <EditText
+            android:id="@+id/admin_user_email"
+            style="@style/AccountField"
+            android:hint="@string/email"
+            android:inputType="textEmailAddress"
+            android:maxLength="254" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/admin_user_enabled"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/user_account_enabled" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/admin_role_viewer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/role_viewer" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/admin_role_editor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/role_editor" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/admin_role_admin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/role_admin" />
+
+        <TextView
+            android:id="@+id/admin_editor_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:accessibilityLiveRegion="polite"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/AccountForm"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <EditText
+        android:id="@+id/note_edit_body"
+        style="@style/AccountField"
+        android:gravity="top"
+        android:hint="@string/note_text"
+        android:inputType="textCapSentences|textMultiLine"
+        android:maxLength="4000"
+        android:maxLines="7"
+        android:minLines="3"
+        android:singleLine="false" />
+
+    <com.google.android.material.checkbox.MaterialCheckBox
+        android:id="@+id/note_edit_pinned"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="@string/pin_note" />
+</LinearLayout>

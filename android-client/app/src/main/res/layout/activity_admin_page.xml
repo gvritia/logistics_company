@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/section_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:focusableInTouchMode="true"
+    android:orientation="vertical">
+
+    <include layout="@layout/section_toolbar" />
+
+    <LinearLayout
+        android:id="@+id/admin_search_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <EditText
+            android:id="@+id/admin_search"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/audit_search"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLength="100"
+            android:minHeight="48dp"
+            android:singleLine="true" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/admin_apply_search"
+            style="@style/AccountButton"
+            android:layout_width="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="@string/find" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/admin_add"
+        style="@style/AccountButton"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/new_user" />
+
+    <TextView
+        android:id="@+id/admin_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite"
+        android:paddingHorizontal="16dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/admin_retry"
+        style="@style/AccountButton.Outlined"
+        android:layout_width="wrap_content"
+        android:layout_marginStart="16dp"
+        android:text="@string/retry" />
+
+    <ScrollView
+        android:id="@+id/admin_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/admin_rows"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="8dp" />
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/admin_page_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:accessibilityLiveRegion="polite"
+        android:gravity="center"
+        android:paddingHorizontal="16dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp"
+        android:paddingBottom="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/admin_previous"
+            style="@style/AccountButton.Outlined"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="@string/previous_page" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/admin_next"
+            style="@style/AccountButton.Outlined"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/next_page" />
+    </LinearLayout>
+</LinearLayout>

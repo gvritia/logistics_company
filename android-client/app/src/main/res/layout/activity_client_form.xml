@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/section_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <include layout="@layout/section_toolbar" />
+
+    <ScrollView
+        android:id="@+id/client_form_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout style="@style/AccountForm">
+
+            <EditText
+                android:id="@+id/edit_client_name"
+                style="@style/AccountField"
+                android:hint="@string/client_name_hint"
+                android:inputType="textCapWords"
+                android:maxLength="150" />
+
+            <EditText
+                android:id="@+id/edit_client_phone"
+                style="@style/AccountField"
+                android:hint="@string/client_phone_label"
+                android:inputType="phone"
+                android:maxLength="32" />
+
+            <EditText
+                android:id="@+id/edit_client_email"
+                style="@style/AccountField"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress"
+                android:maxLength="254" />
+
+            <include layout="@layout/form_actions" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
