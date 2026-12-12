@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/filters_scroll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        style="@style/AccountForm"
+        android:paddingTop="8dp"
+        android:paddingBottom="12dp">
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_client"
+            android:text="@string/client" />
+
+        <Spinner
+            android:id="@id/filter_client"
+            style="@style/FilterSpinner" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_status"
+            android:text="@string/status" />
+
+        <Spinner
+            android:id="@id/filter_status"
+            style="@style/FilterSpinner" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_fragile"
+            android:text="@string/fragile" />
+
+        <Spinner
+            android:id="@id/filter_fragile"
+            style="@style/FilterSpinner" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_category"
+            android:text="@string/weight_category" />
+
+        <Spinner
+            android:id="@id/filter_category"
+            style="@style/FilterSpinner" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_archive"
+            android:text="@string/list_scope" />
+
+        <Spinner
+            android:id="@id/filter_archive"
+            style="@style/FilterSpinner" />
+
+        <EditText
+            android:id="@+id/filter_tag"
+            style="@style/AccountField"
+            android:hint="@string/tag_filter"
+            android:imeOptions="actionDone"
+            android:inputType="text"
+            android:maxLength="50" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_weight_operator"
+            android:text="@string/weight_comparison" />
+
+        <Spinner
+            android:id="@id/filter_weight_operator"
+            style="@style/FilterSpinner" />
+
+        <EditText
+            android:id="@+id/filter_weight_value"
+            style="@style/AccountField"
+            android:hint="@string/weight_filter"
+            android:imeOptions="actionDone"
+            android:inputType="numberDecimal"
+            android:digits="0123456789.,"
+            android:maxLength="16" />
+
+        <TextView
+            style="@style/FilterLabel"
+            android:labelFor="@+id/filter_sort"
+            android:text="@string/sorting" />
+
+        <Spinner
+            android:id="@id/filter_sort"
+            style="@style/FilterSpinner" />
+    </LinearLayout>
+</ScrollView>
